@@ -25,7 +25,7 @@ Interrupt handler (screen.asm) immediately does magenta border, then 5838 pairs 
 
 CPU is running at 14MHz with `nextreg 7,2`. This is to avoid the extra complication of CPU wait states at 28MHz to meet SRAM timing.
 
-It looks like the `nextreg 100,32`. `im2` is not being respected when firing video line input, as everything is shifted up by 32 lines. However Ped7g `linesIRQ.sna` test does not have swrong vertical offset the same way. 
+It looks like the `nextreg 100,32`. `im2` is not being respected when firing video line input, as everything is shifted up by 32 lines. However Ped7g [linesIRQ.sna](https://github.com/MrKWatkins/ZXSpectrumNextTests/tree/develop/Tests/Timing/ScanlineReadingAndInterrupt) test does not have swrong vertical offset the same way. 
 
 There are also some horizontal difference in how the pattern displays. This can be investigated further after finding the problem with vertical offset, maybe.
 

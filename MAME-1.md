@@ -1,7 +1,7 @@
 ## Run
 Configure MAME 0.282b for VGA 50 Hz in NextZXOS testcard (hold down V at power on).
 
-Run [L2TimingTest.nex](bin/L2TimingTest.nex) in MAME and hardware.
+Run [L2TimingTest.nex](https://github.com/Threetwosevensixseven/L2TimingTest/raw/main/bin/L2TimingTest.nex) in MAME and hardware.
 
 ## Results
 

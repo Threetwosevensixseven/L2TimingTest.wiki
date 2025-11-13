@@ -7,12 +7,12 @@ Run [L2TimingTest.nex](bin/L2TimingTest.nex) in MAME and hardware.
 
 Hardware looks like this. Screen is static with no timing variation per frame:
 
-[[/images/hardware1.jpg]|hardware1.jpg]]
+[[/images/hardware1.jpg|hardware1.jpg]]
 
 
 MAME looks like this.  Screen is static with no timing variation per frame:
 
-[[/images/mame1.png]|mame1.png]]
+[[/images/mame1.png|mame1.png]]
 
 
 ## Notes
